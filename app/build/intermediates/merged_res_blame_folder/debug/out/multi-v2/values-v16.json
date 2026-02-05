@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.meetingsapp-mergeDebugResources-49:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\elise\\.gradle\\caches\\9.0-milestone-1\\transforms\\32b769c04307e8cc6aa5359cb2a44943\\transformed\\core-1.12.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}
