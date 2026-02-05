@@ -99,10 +99,7 @@ app/src/main/java/com/meetingsapp/
 
 ## 👨‍💻 Автор
 
-Юрий Ринтиков  
-Студент 2 курса РТУ МИРЭА  
-Информационные системы и технологии (Fullstack)  
-Samsung Academy - Kotlin Track
+
 
 ## 📝 Лицензия
 
